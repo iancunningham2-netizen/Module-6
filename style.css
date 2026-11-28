@@ -8,8 +8,9 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    background-color: #f4f6f8;
-    color: #222222;
+    background-color: #247e96;
+    background-image: url("bone-paw.jpg");
+    color: #1a2530;
 }
 
 /* Header and Flexbox Navigation */
@@ -33,7 +34,7 @@ header h1 {
 }
 
 .nav-list a {
-    color: #ffffff;
+    color: #eef2f6;
     text-decoration: none;
     font-weight: bold;
     padding: 0.5rem 1rem;
