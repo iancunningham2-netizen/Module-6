@@ -80,7 +80,11 @@ main li {
     margin: 0 auto 1.25rem auto;
     border-radius: 6px;
 }
-
+/*Gallery Figure Spacing */
+gallery-item {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
 /* Footer */
 footer {
     text-align: center;
